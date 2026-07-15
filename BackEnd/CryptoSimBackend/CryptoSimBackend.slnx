@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CryptoSimBackend/CryptoSimBackend.vcxproj" Id="c53d01ee-3f8c-4d2b-8e6d-b488e6098b2b" />
+</Solution>

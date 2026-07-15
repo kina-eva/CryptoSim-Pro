@@ -1,0 +1,17 @@
+# C++ build artifacts
+x64/
+*.obj
+*.exe
+*.pdb
+*.ilk
+.vs/
+
+# Node
+node_modules/
+dist/
+
+# Env
+.env
+
+*.vcxproj.user
+.vs/
